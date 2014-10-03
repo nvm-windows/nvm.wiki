@@ -8,7 +8,7 @@ The easiest way to get started is to use the installer. This is found in the [re
 
 If you need to install manually, there is a separate download called `nvm-base.zip`. You should also uninstall any existing versions of node.js.
 
-1. [Download nvm-base.zip](https://github.com/coreybutler/nvm/releases). Extract this to the directory where NVM should be "installed". The default directory used by the installer is `C:\Users\<username>\AppData\Roaming\nvm`, but you can use whatever you like.
+1. [Download nvm-noinstall.zip](https://github.com/coreybutler/nvm/releases). Extract this to the directory where NVM should be "installed". The default directory used by the installer is `C:\Users\<username>\AppData\Roaming\nvm`, but you can use whatever you like.
 
   The zip archive contains three files, including `nvm.exe`, `elevate.vbs`, and `elevate.cmd`. All three of these are required for NVM to function properly. The "elevate" scripts help elevate administrative permissions for actions that require it. This is a critical component for switching between versions of node.js.
 
