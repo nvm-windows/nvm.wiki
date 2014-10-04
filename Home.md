@@ -1,4 +1,4 @@
-So you've decided to try out NVM for Windows, or at least learn more about it. Awesome.
+So you've decided to try out NVM for Windows, or at least learn more about it. Awesome. You can [hack on it](https://github.com/coreybutler/nvm/wiki/Hacking) if you want to.
 
 # Installation
 
