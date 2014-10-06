@@ -26,7 +26,7 @@ If you need to install manually, there is a separate download called `nvm-base.z
 
   Finally, update the system path by appending `%NVM_HOME%;%NVM_SYMLINK%` to the end. The result should look something like:
 
-  ![Env Vars](http://coreybutler.github.io/nvm/images/EnvVars.png)
+  ![Env Vars](http://coreybutler.github.io/nvm-windows/images/EnvVars.png)
 
   **User Variables**: While not _explicitly_ required, these same changes can be applied to the user environment variables as well. This can simplify use of nvm in the console without restarting Windows.
 
