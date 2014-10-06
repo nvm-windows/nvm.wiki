@@ -24,7 +24,7 @@ In order to maintain a clean system, NVM for Windows creates two environment var
 
 `NVM_HOME` contains the directory where NVM is installed. `NVM_SYMLINK` contain the path where the symlink should be created. Both of these are added to the `PATH`, as shown below:
 
-![EnvVars](https://coreybutler.github.io/nvm/images/EnvVars.png)
+![EnvVars](https://coreybutler.github.io/nvm-windows/images/EnvVars.png)
 
 This approach is used to prevent pollution in the environment variables. This is particularly useful when the uninstaller is run. The uninstaller removes `NVM_HOME` and `NVM_SYMLINK` and does a find/replace on the `PATH` to remove these variables from it. This results in a clean and complete uninstall of NVM that doesn't leave any orphan environment variables.
 
