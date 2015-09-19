@@ -68,6 +68,8 @@ If you make changes to the installer that require a plugin, you should get in to
 
 # Building a Release with the Build Script
 
+Requires [goxc](https://github.com/laher/goxc):
+
 A file called `build.bat` is available in the source code. This is the simplest way to build a release. Read the code (there's not too much), but here's what it does for you:
 
 1. Retrieves the version number from the nvm.iss file (assumes it is on line 4) and creates a `dist` output directory. This directory will exist directly under the project root.
