@@ -35,14 +35,14 @@ Junction created for nodejs <<===>> version.2
 
 C:\demo>type nodejs\test.txt
 This is version 2's test.txt
-
-C:\demo>dir
- Volume in drive C has no label.
- Volume Serial Number is 4C7F-6408
 ```
 
 As can be seen below, a junction point presents a much more understandable directory listing
 ```
+C:\demo>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 4C7F-6408
+
  Directory of C:\demo
 
 07/09/2016  02:35 PM    <DIR>          .
