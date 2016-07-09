@@ -1,6 +1,6 @@
 ## Elevator pitch for Junction Points
 
-On Windows, a *[NTFS junction point](https://en.wikipedia.org/wiki/NTFS_junction_point)* can generally be created and deleted without any special privileges, and were created as a safer alternative to directory symlinks.   If **nvm-windows** switched its implementation to use NTFS junction points, it could would be simpler, more usable, and present lower security risks.   
+On Windows, a *[NTFS junction point](https://en.wikipedia.org/wiki/NTFS_junction_point)* can generally be created and deleted without any special privileges; junction points were created as a safer alternative to directory symlinks.   If **nvm-windows** switched its implementation to use NTFS junction points, it could would be simpler, more usable, and present lower security risks.   
 
 ## The demo
 
