@@ -6,7 +6,7 @@ On Windows, a *[NTFS junction point](https://en.wikipedia.org/wiki/NTFS_junction
 
 Using NTFS junctions is really simple, this should give you the idea:
 
-``` command
+``` 
 
 C:\demo>dir
  Volume in drive C has no label.
