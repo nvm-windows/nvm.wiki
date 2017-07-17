@@ -4,6 +4,10 @@ In the meantime, here are some common issues and workarounds:
 
 # Spaces in pathnames/installation root
 
+This issue should be resolved as of version 1.1.6. 
+
+_If you are working with an older version..._
+
 Some environments aren't picking up on space-escaping. If you're having problems with Windows recognizing NVM4W, try installing it on a path with no spaces, like `C:\nvm`. The same situation is relevant for the symlink path, so you may want to use something other than `C:\Program Files\nodejs` for the symlink root.
 
 # Permissions
