@@ -23,3 +23,7 @@ Several people have complained about this, and I'm sorry... but I'm not the guy 
 The installer attempts to take over any existing installations of Node, but the process can be more complex than it appears on the surface. Depending on which version of Windows you have and how your desktop is setup, there can be issues with modifying a path in the registry for an application you don't control, user accounts associated with an existing app, roaming profiles, etc.
 
 I only have a couple of versions of Windows to test on, but it's far from the complete Microsoft Windows catalog. The one solution that seems to always work is uninstalling Node before installing NVM4W.
+
+# How do I use yarn with nvm-windows?
+
+Yarn is an npm package. `npm install -g yarn` will install it. Remember, yarn is not officially released with Node.js, so this will need to be repeated for each new installation of Node.js.
