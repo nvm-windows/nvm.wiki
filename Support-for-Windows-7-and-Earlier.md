@@ -1,4 +1,4 @@
-NVM for Windows doesn't support anything Microsoft doesn't support in their mainstream support line. Windows 7 reached EOL (End of Life) on [January 1, 2015](https://support.microsoft.com/en-us/lifecycle/search/default.aspx?alpha=windows%207). Windows 8 reached EOL on [January 12, 2016](https://support.microsoft.com/en-us/lifecycle/search?alpha=windows%208) with no extended support. Windows 8.1 will reach EOL on January 9, 2018.
+NVM for Windows doesn't support anything Microsoft doesn't support in their mainstream support line. Windows 7 reached EOL (End of Life) on [January 1, 2015](https://support.microsoft.com/en-us/lifecycle/search/default.aspx?alpha=windows%207). Windows 8 reached EOL on [January 12, 2016](https://support.microsoft.com/en-us/lifecycle/search?alpha=windows%208) with no extended support. Windows 8.1 reached EOL on January 9, 2018.
 
 ## Why would you do that when so many people still use Windows 7?
 
