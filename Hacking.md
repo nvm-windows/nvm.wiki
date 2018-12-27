@@ -80,7 +80,7 @@ A file called `build.bat` is available in the source code. This is the simplest 
 
 That's it. Those are the files you'll find on the release page.
 
-# Proper Installation
+# Validating Installation
 
 To validate your installation, double check the environment variables. Two new environment variables should exist: `NVM_HOME` and `NVM_SYMLINK`. These are added to the `PATH` variable. Remember, they should look like:
 
