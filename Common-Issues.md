@@ -4,7 +4,7 @@ In the meantime, here are some common issues and workarounds:
 
 # Spaces in pathnames/installation root
 
-This issue should be resolved as of version 1.1.6. 
+This issue should be resolved as of version 1.1.8. 
 
 _If you are working with an older version..._
 
