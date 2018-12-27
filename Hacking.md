@@ -79,3 +79,35 @@ A file called `build.bat` is available in the source code. This is the simplest 
 5. Zips the installer (nvm-setup.zip) & removes the temporary files.
 
 That's it. Those are the files you'll find on the release page.
+
+# Proper Installation
+
+To validate your installation, double check the environment variables. Two new environment variables should exist: `NVM_HOME` and `NVM_SYMLINK`. These are added to the `PATH` variable. Remember, they should look like:
+
+![EnvVars](https://coreybutler.github.io/nvm-windows/images/EnvVars.png)
+
+The `NVM_HOME` variable should point to the _NVM_ installation root, **not the Node root**! For example, the contents of this file will contain the `nvm.exe` file:
+
+![NVM Installation Directory](https://coreybutler.github.io/nvm-windows/images/install-nvm-root.png)
+
+The `NVM_SYMLINK` will point to a _symlink_ directory, not a physical directory. In other words, it will look like a shortcut:
+
+![NVM Installation Directory](https://coreybutler.github.io/nvm-windows/images/install-symlink.png)
+
+At this point, the `nvm` command should be available (may require restarting the terminal/shell in order for the shell to recognize the new `PATH` updates).
+
+Next, execute `nvm root` to determine where your Node.js installation files are stored. This is normally defined during the installation process, but it can also be defined through the command line utility (run `nvm help` for details).
+
+![Node Root Directory](https://coreybutler.github.io/nvm-windows/images/install-nvm-root-cmd.png)
+
+Next, install a few versions of Node.js. They should appear in the root directory alongside the `elevate` scripts.
+
+![Node Root Directory](https://coreybutler.github.io/nvm-windows/images/install-node-versions.png)
+
+Each individual Node directory will look like:
+
+![Node Root Directory](https://coreybutler.github.io/nvm-windows/images/install-specific-node-version.png)
+
+Notice the presence of the `node.exe` file, the `node_modules` directory, and the `npm`/`npx` global commands. The other files in this screenshot are just global modules/tools I already had when this screenshot was taken (so you won't have these)... gulp, [metadoc](https://github.com/author/metadoc), [porthog](https://github.com/coreybutler/porthog), and [workspace/ws](https://github.com/coreybutler/workspace).
+
+**NOTICE**: You may also see a `node32.exe` or a `node64.exe`. This is normal if you have install both 32-bit and 64-bit versions of a Node instance. The _active_ version is always called `node.exe`. The 32/64-bit executable is renamed to `node.exe` (and vice versa) when switching versions.
