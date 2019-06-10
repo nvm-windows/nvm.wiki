@@ -46,3 +46,7 @@ If you need to install manually, there is a separate download called `nvm-base.z
   If you chose **not** to set the user environment variables in step 2, you may need to restart Windows in order for it to recognize NVM in the path. If you did set the user environment variables, you don't need to do anything else.
 
   Type `nvm` in the console window. It should show the help menu. This is confirmation that NVM for Windows is successfully installed. Congrats, you did it by hand!
+
+# Uninstall
+
+Have a look at the installation path - `C:\Users\[username]\AppData\Roaming\nvm` is the default path. In this folder you'll find unins000.exe. Double-click it and agree to removing NVM and all Node-versions in the following steps.
