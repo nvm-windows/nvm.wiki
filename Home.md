@@ -6,7 +6,7 @@ The easiest way to get started is to use the installer. This is found in the [re
 
 ### Manual Installation
 
-If you need to install manually, there is a separate download called `nvm-base.zip`. You should also uninstall any existing versions of node.js.
+If you need to install manually, there is a separate download called `nvm-noinstall.zip`. You should also uninstall any existing versions of node.js.
 
 1. [Download nvm-noinstall.zip](https://github.com/coreybutler/nvm/releases). Extract this to the directory where NVM should be "installed". The default directory used by the installer is `C:\Users\<username>\AppData\Roaming\nvm`, but you can use whatever you like.
 
