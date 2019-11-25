@@ -4,7 +4,7 @@ In the meantime, here are some common issues and workarounds:
 
 # Spaces in pathnames/installation root
 
-This issue should be resolved as of version 1.1.8. 
+This issue should be resolved as of version 1.1.8. Please note I'm woefully behind in cutting this new release, but am working on a new release process. In the meantime, it's possible to download the source or use a patched version from https://github.com/s-h-a-d-o-w/nvm-windows/releases (from the person who submitted the fix).
 
 _If you are working with an older version..._
 
