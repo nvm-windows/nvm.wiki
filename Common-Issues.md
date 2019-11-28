@@ -20,9 +20,13 @@ Several people have complained about this, and I'm sorry... but I'm not the guy 
 
 # Uninstall Existing Node Installation Before Installing NVM4W
 
-The installer attempts to take over any existing installations of Node, but the process can be more complex than it appears on the surface. Depending on which version of Windows you have and how your desktop is setup, there can be issues with modifying a path in the registry for an application you don't control, user accounts associated with an existing app, roaming profiles, etc.
+The installer attempts to take over any existing installations of Node for you, but the process can be more complex than it appears. The most common source of problems is when users install NVM4W using a different account or with different permissions than those which are used to install prior versions. The bottom line is permissions for installing/uninstalling applications are quite strict and NVM4W may not be able to absorb prior installations.
 
-I only have a couple of versions of Windows to test on, but it's far from the complete Microsoft Windows catalog. The one solution that seems to always work is uninstalling Node before installing NVM4W.
+**The best course of action is to uninstall prior versions of Node before installing NVM4W.** In some cases, you can uninstall prior versions afterwards, but the only reliable way I've consistently seen it work is by removing prior versions before installing NVM4W.
+
+Depending on which version of Windows you have and how your desktop is setup, there can be issues with modifying a path in the registry for an application you don't control, user accounts associated with an existing app, roaming profiles, etc.
+
+I only have a couple of versions of Windows to test on, but it's far from the complete Microsoft Windows catalog. Again, the one consistent solution that always seems to work is uninstalling Node before installing NVM4W.
 
 # How do I use yarn with nvm-windows?
 
