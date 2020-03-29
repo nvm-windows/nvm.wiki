@@ -40,7 +40,7 @@ Yarn is an npm package. `npm install -g yarn` will install it. Remember, yarn is
 
 # Special Terminal Shells
 
-Per issue [#417](https://github.com/coreybutler/nvm-windows/issues/417), some shells do not respect UAC prompts (i.e. requesting administrator permissions). NVM for Windows cannot control how terminals work, and due to the sheer number of custom terminals available (mingw, cmder, ConEmu, cygwin, hyper, etc). Only official Windows terminals are support (CMD and PowerShell). Bash for Windows support may come in the future.
+Per issue [#417](https://github.com/coreybutler/nvm-windows/issues/417), some shells do not respect UAC prompts (i.e. requesting administrator permissions). NVM for Windows cannot control how terminals work, and due to the sheer number of custom terminals available (mingw, cmder, ConEmu, cygwin, hyper, etc). Only official Windows terminals are supported (CMD and PowerShell). Bash for Windows support may come in the future.
 
 If you are using a special terminal that does not respect UAC requests, you may see errors like this:
 
