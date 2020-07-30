@@ -45,3 +45,7 @@ Per issue [#417](https://github.com/coreybutler/nvm-windows/issues/417), some sh
 If you are using a special terminal that does not respect UAC requests, you may see errors like this:
 
 ![mingw64](https://user-images.githubusercontent.com/34411735/51171128-f923f880-18a7-11e9-9b82-0a16396e012e.png)
+
+# "The system cannot find the path specified"
+
+If Windows cannot find NVM, try restarting the terminal/powershell first. If the issue persists, it may be due to a misconfiguration in the terminal. See this [stackoverflow answer](https://superuser.com/questions/727316/error-in-command-line-the-system-cannot-find-the-path-specified) for a possible fix.
