@@ -34,6 +34,8 @@ If you are getting the following when attempting to upgrade your npm version, yo
 
 `npm ERR! path C:\Program Files\nodejs\npm.cmd npm ERR! code EEXIST npm ERR! Refusing to delete C:\Program Files\nodejs\npm.cmd: is outside C:\Program Files\nodejs\node_modules\npm and not a link npm ERR! File exists: C:\Program Files\nodejs\npm.cmd npm ERR! Move it away, and try again.`
 
+Some older versions of npm have hard coded paths that prevent automatic removal. Several users have found [manual workarounds](https://github.com/coreybutler/nvm-windows/issues/500#issuecomment-571619789) that work well.
+
 # How do I use yarn with nvm-windows?
 
 Yarn is an npm package. `npm install -g yarn` will install it. Remember, yarn is not officially released with Node.js, so this will need to be repeated for each new installation of Node.js.
