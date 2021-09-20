@@ -2,9 +2,23 @@ There are a couple of common issues folks run into. I try to fix them/accept PR'
 
 In the meantime, here are some common issues and workarounds:
 
+# Antivirus
+
+Some versions (particularly 1.1.8 and nvm-update.exe) are not code-signed. Some antivirus services use machine learning algorithms to determine threats on unsigned executables. If your antivirus recognizes a threat with a name like `!ml`, `ML` or `.ML`, it indicates a machine learning algorithm is making a guess about the application. These are not the same as known virus signatures. NVM4W has no malicious code, but version 1.1.8 is not code signed. See the [release notes](https://github.com/coreybutler/nvm-windows/releases/tag/1.1.8) under the `WARNING` section for details.
+
+After an undetermined number of installations, Microsoft Defender and Microsoft SmartScreen will trust the application. However; there is no way of knowing what that number is. You may need to make an exception in your antivirus for NVM4W.
+
+- [Create a Windows Defender Exclusion](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
+
+If you cannot download a release, you may need to **_temporarily_** disable realtime protection. Always remember to turn this back on after your download completes!
+
+![disable windows defender realtime](https://github.com/coreybutler/staticassets/raw/master/images/windows_defender_disable.jpg)
+
+_Take note_ that running nvm-update.exe will download nvm-setup.zip, then extract all of the relevant files to update your installation and cleanup when done. You may need to temporarily disable Windows Defender realtime protection while doing this as well.
+
 # Spaces in pathnames/installation root
 
-This issue should be resolved as of version 1.1.8. Please note I'm woefully behind in cutting this new release, but am working on a new release process. In the meantime, it's possible to download the source or use a patched version from https://github.com/s-h-a-d-o-w/nvm-windows/releases (from the person who submitted the fix).
+This issue should be resolved as of version 1.1.8.
 
 _If you are working with an older version..._
 
