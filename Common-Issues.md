@@ -18,7 +18,7 @@ The **second most common permission issue** is trying to use a protected directo
 
 Several people have complained about protected directories, and I'm sorry... but I'm not the person to talk to about that. Your best bet is to reach out to Microsoft, because it's an operating system requirement. Every program has to deal with this. Remember that NVM4W is basically an installer, so it needs installer-like permissions.
 
-The **third most common permission issue** is conflicting permissions. Many users fail to uninstall old versions of Node before installing NVM4W. The NVM for Windows installer attempts to migrate existing Node installations into NVM4W, but old installations can prevent this. The original Node installation is often installed with different user permissions, making it impossible for NVM4W to uninstall it. This results in two conflicting installations of Node. Node can phyiscally exist in more than one location, but only one version can be used at a time. This is why the README recommend uninstalling previous versions of Node before installing NVM4W.
+The **third most common permission issue** is conflicting permissions. Many users fail to uninstall old versions of Node before installing NVM4W. The NVM for Windows installer attempts to migrate existing Node installations into NVM4W, but old installations can prevent this. The original Node installation is often installed with different user permissions, making it impossible for NVM4W to uninstall it. This results in two conflicting installations of Node. Node can physically exist in more than one location, but only one version can be used at a time. This is why the README recommends uninstalling previous versions of Node before installing NVM4W.
 
 # Antivirus
 
