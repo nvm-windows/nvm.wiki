@@ -2,7 +2,7 @@ There are a couple of common issues folks run into. I try to fix them/accept PR'
 
 In the meantime, here are some common issues and workarounds:
 
-# Permissions (Exit 1, Exit 5, Access Denied)
+# Permissions (Exit 1, Exit 5, Access Denied, Exit 145)
 
 By popular demand, NVM4W 1.1.8 introduced support for developer mode. In other words, you won't receive a UAC prompt to elevate permissions if it's not explicitly necessary. If you prefer to be prompted for UAC rights, use NVM4W 1.1.7. 
 
@@ -19,6 +19,8 @@ The **second most common permission issue** is trying to use a protected directo
 Several people have complained about protected directories, and I'm sorry... but I'm not the person to talk to about that. Your best bet is to reach out to Microsoft, because it's an operating system requirement. Every program has to deal with this. Remember that NVM4W is basically an installer, so it needs installer-like permissions.
 
 The **third most common permission issue** is conflicting permissions. Many users fail to uninstall old versions of Node before installing NVM4W. The NVM for Windows installer attempts to migrate existing Node installations into NVM4W, but old installations can prevent this. The original Node installation is often installed with different user permissions, making it impossible for NVM4W to uninstall it. This results in two conflicting installations of Node. Node can physically exist in more than one location, but only one unscoped (i.e. globally available) version can be used at a time. This is why the README recommends uninstalling previous versions of Node before installing NVM4W.
+
+The _Exit 145: The directory is not empty_ error is passed through from Windows itself. The error is self-explanatory. Most users encounter this because they're trying to change the Node.js version from within the directory of the Node installation. For example, if your root is `C:\nvm4w` and you install Node 16.9.1, it will be available at `C:\nvm4w\v16.9.1`. If you navigate to `C:\nvm4w\v16.9.1` in the terminal/powershell or keep it open in Windows explorer, Windows will lock the directory. If you try to run `nvm use 16.11.0` (another version of Node), it will not be able to remove the original symlink, because it is locked. The easiest way to bypass this is to navigate to another directory (i.e. `cd C:\` before running `nvm use x.x.x`).
 
 # Antivirus
 
