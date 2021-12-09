@@ -81,3 +81,20 @@ If you are using a special terminal that does not respect UAC requests, you may 
 # "The system cannot find the path specified"
 
 If Windows cannot find NVM, try restarting the terminal/powershell first. If the issue persists, it may be due to a misconfiguration in the terminal. See this [stackoverflow answer](https://superuser.com/questions/727316/error-in-command-line-the-system-cannot-find-the-path-specified) for a possible fix.
+
+# Delayed Changes
+
+Whenever `nvm use x.x.x` is called, NVM for Windows updates a symlink pointing to the `x.x.x` installation root. This can take a few milliseconds on the operating system, meaning the change is not _immediately_ available. Some users have run into problems with this in CI environments with code like:
+
+```sh
+nvm use lts
+npm i -g yarn
+```
+
+In some (not all) environments, the `nvm use lts` background process has not completed before the `npm i -g yarn` command is executed, causing it to fail. If you encounter this issue, add a slight delay:
+
+```sh
+nvm use lts
+start-sleep -seconds 1
+npm i -g yarn
+```
