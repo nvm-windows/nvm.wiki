@@ -98,3 +98,25 @@ nvm use lts
 start-sleep -seconds 1
 npm i -g yarn
 ```
+
+# Why isn't .nvmrc supported? Why aren't some nvm for macOS/Linux features supported?
+
+The `.nvmrc` file is a concept that's a part of the nvm project. This project is and always has been different from the original nvm project. This project does not strive to be a mirror of the original nvm project.
+
+The primary reason why `.nvmrc` files aren't supported is due to a key difference in the design philosophy. The nvm project uses a shim to access Node.js, whereas this project does not. 
+
+A shim is an executable/command that relays commands to another executable. Shims can reconstruct the command, which includes reading a config file (i.e. `.nvmrc` for a version, then constructing the command using the path to the nvmrc-specified version of Node. 
+
+Historically, shims cause edge cases on Windows systems. It is often deemed unreliable. The most common issue is failure to relay user and directory context directly to the other executable. For example, the current working directory of the shim is recognized instead of the Node executable, or the owner of the shim would differ from the user executing the script. It requires some scripts to be aware they're operating in the context of a shim instead of directly with Node.js. See the [edge cases](https://github.com/nodejs/version-management/blob/main/edge_cases.md#permission-problems-shims) in the version management workgroup. The bottom line is calling a shim is not the same as calling `node.exe`.
+
+NVM for Window's was designed to use Node.js executables directly. This is why symlinks are used instead of a shim. Philosophically, it aligns with how Node (or any runtime) is used without a version manager.
+
+**_A note on the author's intentions:_**
+
+Even though the name of this project is similar to an earlier project, they are not the same. I have no intention of adding `.nvmrc` support or mirroring nvm's every move (nor the other way around). 
+
+There has long been [confusion](https://github.com/nodejs/version-management/blob/main/edge_cases.md#confused-community) around version management tools and what they're supposed to do. Attempts were made to [align the goals of version management](https://github.com/nodejs/version-management), but they ultimately fell flat, leading to no official standards. With the introduction of new JavaScript runtimes (like Deno) and cultures, I believe this effort transcends more than a single governance group.
+
+The popularity of `.nvmrc` indicates there is a _desire_ for more automated runtime/environment management. I feel this myself. However; the scope of _this_ project has always been version management, not runtime or environment management. I've spent considerable time thinking about these concepts though. I believe runtime management is a valid community need/desire, but I also feel the .nvmrc concept only addresses a small part of it. 
+
+Instead of breaking the design scope of this project, I've chosen to work on a successor: [rt, described in "the future of this project"](https://github.com/coreybutler/nvm-windows/discussions/565#discussioncomment-58112). By harnessing the lessons learned from this project (which are plentiful), we're better equipped to build a better/unified overall solution for all users.
