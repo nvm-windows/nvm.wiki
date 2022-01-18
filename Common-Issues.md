@@ -8,7 +8,7 @@ By popular demand, NVM4W 1.1.8 introduced support for developer mode. In other w
 
 If you do not run the nvm.exe file with appropriate permissions, you may receive an `exit 1`, `exit 5`, or `Access Denied` error. These come straight from Windows, indicating the user account does not have permissions to do what you're trying to do. 
 
-The **most common permission issue** has to do with creating symlinks. NVM4W uses symlinks (`mklink` is used in `nvm use`) to redirect the Node installation path to the appropriate installation. Windows requires elevated administrative privileges to create symlinks, but developer mode eases these restrictions.
+The **most common permission issue** has to do with creating symlinks. NVM4W uses symlinks (`mklink` is used in `nvm use`) to redirect the Node installation path to the appropriate installation. _Windows requires elevated administrative privileges to create symlinks_, but developer mode eases these restrictions.
 
 It's best to enable developer mode on Windows 10, which will grant your user account slightly elevated permissions. See how to [Enable Your Device for Development](https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development#:~:text=Enable%20Developer%20Mode%20in%20Windows%2010%201%20From,click%20Yes%20to%20accept%20the%20change.%20See%20More.)
 
