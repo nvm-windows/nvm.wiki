@@ -14,7 +14,7 @@ It's best to enable developer mode on Windows 10, which will grant your user acc
 
 ![Enable Developer Mode](https://github.com/coreybutler/staticassets/raw/master/images/windows-10-enable-developer-mode.png)
 
-The **second most common permission issue** is trying to use a protected directory for storing Node installations. Windows requires administrative privileges to write to `C:\Program Files`. Many users want to install different versions of Node to this directory, but this forces NVM4W to create download (write) Node/npm to a protected directory. It's typically simpler to store Node installations in an alternative directory, such as `C:\nvm4w`.
+The **second most common permission issue** is trying to use a protected directory for storing Node installations. Windows requires administrative privileges to write to `C:\Program Files`. Many users want to install different versions of Node to this directory, but this forces NVM4W to create download (write) Node/npm to a protected directory. It's typically simpler to store Node installations in an alternative directory, such as `C:\nvm4w`, or on another drive such as `d:\nodejs`.
 
 Several people have complained about protected directories, and I'm sorry... but I'm not the person to talk to about that. Your best bet is to reach out to Microsoft, because it's an operating system requirement. Every program has to deal with this. Remember that NVM4W is basically an installer, so it needs installer-like permissions.
 
