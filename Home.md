@@ -1,3 +1,6 @@
+## Notice: If you're trying to troubleshoot a problem, see the [common issues](https://github.com/coreybutler/nvm-windows/wiki/Common-Issues) page.
+
+
 So you've decided to try out NVM for Windows, or at least learn more about it. Awesome. You can [hack on it](https://github.com/coreybutler/nvm/wiki/Hacking) or [build from source](https://github.com/coreybutler/nvm/wiki/Build-Yourself) if you want to.
 
 # Installation
