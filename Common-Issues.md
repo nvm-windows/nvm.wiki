@@ -66,7 +66,7 @@ Make sure you are using NVM for Windows 1.1.7 or greater. Older versions of NVM4
 
 Some users attempt to install old versions of npm for testing. Be aware that newer versions of npm won't necessarily work on older versions of Node.js. Older versions of npm won't necessarily work on newer versions of Node.js. NVM4W does not manage npm, it merely installs it. It is up to developers to assure the versions of Node/npm they're using are compatible.
 
-# Upgrading NPM
+# Upgrading npm
 
 Some users experience the following error:
 
