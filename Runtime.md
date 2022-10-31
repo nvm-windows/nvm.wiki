@@ -7,3 +7,7 @@ I eventually decided to start working on a new cross-platform version manager in
 I intend to deprecate NVM for Windows someday, after I've released Runtime. There are two things slowing work on Runtime. First, client engagements. I am wrapping up the most time-consuming project this year and will have much more time around the 2022 holidays. The other thing slowing down Runtime development is _this_ project (bug fixes). So, I'm **freezing feature development** on NVM for Windows.
 
 All new features and/or enhancements will be marked as `consider for rt`, which means I'll be reviewing them and including those that make the cut in Runtime.
+
+You can see the initial announcement about Runtime [here](https://github.com/coreybutler/nvm-windows/discussions/565#discussioncomment-58112).
+
+I will make announcements at [https://twitter.com/goldglovecb](https://twitter.com/goldglovecb) as development progresses.
