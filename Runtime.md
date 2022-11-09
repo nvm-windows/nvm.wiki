@@ -12,4 +12,6 @@ All new features and/or enhancements will be marked as [`consider for rt`](https
 
 You can see the initial announcement about Runtime [here](https://github.com/coreybutler/nvm-windows/discussions/565#discussioncomment-58112).
 
-I will make announcements at [https://twitter.com/goldglovecb](https://twitter.com/goldglovecb) as development progresses.
+## Updates
+
+To be notified when the Runtime beta is ready, complete [this form](https://t.co/oGqQCM9FPx) (the last survey question allows you to sign up). I'll also post Runtime updates on Twitter (assuming Elon doesn't paywall it) [@goldglovecb](https://twitter.com/goldglovecb).
