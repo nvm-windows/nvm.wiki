@@ -132,3 +132,15 @@ There has long been [confusion](https://github.com/nodejs/version-management/blo
 The popularity of `.nvmrc` indicates there is a _desire_ for more automated runtime/environment management. I feel this myself. However; the scope of _this_ project has always been version management, not runtime or environment management. I've spent considerable time thinking about these concepts though. I believe runtime management is a valid community need/desire, but I also feel the .nvmrc concept only addresses a small part of it. 
 
 Instead of breaking the design scope of this project, I've chosen to work on a successor: [rt, described in "the future of this project"](https://github.com/coreybutler/nvm-windows/discussions/565#discussioncomment-58112). By harnessing the lessons learned from this project (which are plentiful), we're better equipped to build a better/unified overall solution for all users.
+
+# How can I use two different versions of Node.js at the same time?
+
+NVM4W is not designed to manage more than one version of Node.js at the same time, but it is still possible to run more than one version at the same time. If you need to run more than one version of Node at the same time, use the absolute path of the version you want. For example, if your NVM4W installation looks like this:
+
+![image](https://user-images.githubusercontent.com/770982/203626288-dbd84e6b-8397-471c-8e91-df5ddc4e2932.png)
+
+It is possible to run a script directly, like this:
+
+![image](https://user-images.githubusercontent.com/770982/203626507-4462cf75-759d-478c-ac9d-ee3c4bd3a3e4.png)
+
+In other words, run `C:\path\to\version\node.exe myscript.js` instead of just `node myscript.js`.
