@@ -50,6 +50,8 @@ Some environments aren't picking up on space-escaping. If you're having problems
 
 # Uninstall Existing Node Installation Before Installing NVM4W
 
+If you're unsure whether you're impacted by this, try using the [pathfinder troubleshooting utility](https://github.com/coreybutler/nvm-windows/tree/master/utilities/pathfinder).
+
 The installer attempts to take over any existing installations of Node for you, but the process can be more complex than it appears. The most common source of problems is when users install NVM4W using a different account or with different permissions than those which are used to install prior versions. The bottom line is permissions for installing/uninstalling applications are quite strict and NVM4W may not be able to absorb prior installations.
 
 **The best course of action is to uninstall prior versions of Node before installing NVM4W.** In some cases, you can uninstall prior versions afterwards, but the only reliable way I've consistently seen it work is by removing prior versions before installing NVM4W.
