@@ -144,3 +144,7 @@ It is possible to run a script directly, like this:
 ![image](https://user-images.githubusercontent.com/770982/203626507-4462cf75-759d-478c-ac9d-ee3c4bd3a3e4.png)
 
 In other words, run `C:\path\to\version\node.exe myscript.js` instead of just `node myscript.js`.
+
+The same is possible with npm:
+
+<img width="503" alt="image" src="https://user-images.githubusercontent.com/770982/203659004-18b9e74a-ea62-4856-bd99-8af725da8f9c.png">
