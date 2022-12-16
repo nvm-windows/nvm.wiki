@@ -131,7 +131,7 @@ There has long been [confusion](https://github.com/nodejs/version-management/blo
 
 The popularity of `.nvmrc` indicates there is a _desire_ for more automated runtime/environment management. I feel this myself. However; the scope of _this_ project has always been version management, not runtime or environment management. I've spent considerable time thinking about these concepts though. I believe runtime management is a valid community need/desire, but I also feel the .nvmrc concept only addresses a small part of it. 
 
-Instead of breaking the design scope of this project, I've chosen to work on a successor: [rt, described in "the future of this project"](https://github.com/coreybutler/nvm-windows/discussions/565#discussioncomment-58112). By harnessing the lessons learned from this project (which are plentiful), we're better equipped to build a better/unified overall solution for all users.
+Instead of breaking the design scope of this project, I've chosen to work on a successor: [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime). This was first announced at [rt, described in "the future of this project" section](https://github.com/coreybutler/nvm-windows/discussions/565#discussioncomment-58112). By harnessing the lessons learned from this project (which are plentiful), we're better equipped to build a better/unified overall solution for all users (not just Windows users).
 
 # How can I use two different versions of Node.js at the same time?
 
