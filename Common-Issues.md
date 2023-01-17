@@ -149,7 +149,7 @@ The same is possible with npm:
 
 <img width="503" alt="image" src="https://user-images.githubusercontent.com/770982/203659004-18b9e74a-ea62-4856-bd99-8af725da8f9c.png">
 
-# npm is not recognized
+# Why do I get "npm is not recognized"
 
 After a new installation, if npm is not recognized, it is usually attributed to one of the following reasons:
 
