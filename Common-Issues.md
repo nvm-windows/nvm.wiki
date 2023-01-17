@@ -148,3 +148,25 @@ In other words, run `C:\path\to\version\node.exe myscript.js` instead of just `n
 The same is possible with npm:
 
 <img width="503" alt="image" src="https://user-images.githubusercontent.com/770982/203659004-18b9e74a-ea62-4856-bd99-8af725da8f9c.png">
+
+# npm is not recognized
+
+After a new installation, if npm is not recognized, it is usually attributed to one of the following reasons:
+
+1. Node wasn't installed (i.e. `nvm install <version>`)
+1. The user account used to install Node did not have permissions to install it properly (see [#permissions-exit-1-exit-5-access-denied-exit-145](permissions))
+1. The user did not remove an old Node.js installation before installing NVM for Windows.
+1. A proxy or bad network connection prevented the download of npm.
+1. The user tried to install a version of Node with an ([unsupported shell](#special-terminal-shells)), such as Cygwin.
+
+# Why do I need to uninstall Node.js before installing NVM for Windows?
+
+When NVM for Windows is installed, it adds the `NVM_SYMLINK` to the `PATH` environment variable. The `NVM_SYMLINK` points to the directory where the operating system will look for the `node.exe` file. Windows scans the `PATH` entries, looking for `node.exe`, which it will find when it reaches the `NVM_SYMLINK` value. Here's an example of the `PATH`:
+
+<img width="375" alt="image" src="https://user-images.githubusercontent.com/770982/212928154-4b8a2f35-05db-4d81-b276-c76ec309b275.png">
+
+Windows scans each directory one-by-one until it finds `node.exe`, starting with `C:\Users\corey\go\bin`. It won't find `node.exe` there, so it moves on to `C:\Users\corey\AppData\Local\GithubDesktop\bin` and so on until it does find `node.exe` (in `NVM_SYMLINK`).
+
+If Node.js is already installed before NVM4W is installed, there will be another directory containing Node.js _before_ `NVM_SYMLINK` in the `PATH`. The result of this is anytime you run `node myscript.js`, it will find the previously installed version, not the version installed by NVM4W.
+
+The NVM4W installer has an option which attempts to move the old Node.js version into a directory it can manage, but sometimes this is not possible. Sometimes Windows won't allow this because a different user added the original Node.js installation, or the current user doesn't have permissions to change the registry _from the NVM4W installation process_. Sometimes the only way to move/uninstall Node.js is using its dedicated uninstaller. This is why we recommend uninstalling Node.js before installing NVM4W.
