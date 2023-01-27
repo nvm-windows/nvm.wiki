@@ -96,7 +96,7 @@ Per issue [#417](https://github.com/coreybutler/nvm-windows/issues/417), some sh
 
 If you are using a special terminal that does not respect UAC requests, you may see errors like this:
 
-![mingw64](https://user-images.githubusercontent.com/34411735/51171128-f923f880-18a7-11e9-9b82-0a16396e012e.png)
+<img src="https://user-images.githubusercontent.com/34411735/51171128-f923f880-18a7-11e9-9b82-0a16396e012e.png" width="600"/>
 
 # "The system cannot find the path specified"
 
@@ -145,17 +145,42 @@ Instead of breaking the design scope of this project, I've chosen to work on a s
 
 NVM4W is not designed to manage more than one version of Node.js at the same time, but it is still possible to run more than one version at the same time. If you need to run more than one version of Node at the same time, use the absolute path of the version you want. For example, if your NVM4W installation looks like this:
 
-![image](https://user-images.githubusercontent.com/770982/203626288-dbd84e6b-8397-471c-8e91-df5ddc4e2932.png)
+<img src="https://user-images.githubusercontent.com/770982/203626288-dbd84e6b-8397-471c-8e91-df5ddc4e2932.png" width="600"/>
 
 It is possible to run a script directly, like this:
 
-![image](https://user-images.githubusercontent.com/770982/203626507-4462cf75-759d-478c-ac9d-ee3c4bd3a3e4.png)
+<img src="https://user-images.githubusercontent.com/770982/203626507-4462cf75-759d-478c-ac9d-ee3c4bd3a3e4.png" width="600"/>
 
 In other words, run `C:\path\to\version\node.exe myscript.js` instead of just `node myscript.js`.
 
 The same is possible with npm:
 
-<img width="503" alt="image" src="https://user-images.githubusercontent.com/770982/203659004-18b9e74a-ea62-4856-bd99-8af725da8f9c.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/770982/203659004-18b9e74a-ea62-4856-bd99-8af725da8f9c.png">
+
+You can even run npm commands this way. For example, your package.json could look like this:
+
+```js
+{
+  "name": "tmp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "echo \"running script from package.json...\""
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "porthog": "^1.0.1"
+  }
+}
+```
+
+Running the `dev` command would look like this:
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/770982/215178544-2f66df20-a91d-4688-87f2-e314cecddc2f.png">
+
 
 # Why do I get "npm is not recognized"
 
@@ -171,7 +196,7 @@ After a new installation, if npm is not recognized, it is usually attributed to 
 
 When NVM for Windows is installed, it adds the `NVM_SYMLINK` to the `PATH` environment variable. The `NVM_SYMLINK` points to the directory where the operating system will look for the `node.exe` file. Windows scans the `PATH` entries, looking for `node.exe`, which it will find when it reaches the `NVM_SYMLINK` value. Here's an example of the `PATH`:
 
-<img width="375" alt="image" src="https://user-images.githubusercontent.com/770982/212928154-4b8a2f35-05db-4d81-b276-c76ec309b275.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/770982/212928154-4b8a2f35-05db-4d81-b276-c76ec309b275.png">
 
 Windows scans each directory one-by-one until it finds `node.exe`, starting with `C:\Users\corey\go\bin`. It won't find `node.exe` there, so it moves on to `C:\Users\corey\AppData\Local\GithubDesktop\bin` and so on until it does find `node.exe` (in `NVM_SYMLINK`).
 
