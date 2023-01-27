@@ -1,6 +1,14 @@
-There are a couple of common issues folks run into. I try to fix them/accept PR's when possible, but there are a few things I've simply held off on. Why? I'm building a new version that's cross-platform compatible, and I'm trying to get infrastructure setup for things like auto-update.
+There are a couple of common issues folks run into. I try to fix them/accept PR's when possible, but some things need to be fixed by users. 
 
-In the meantime, here are some common issues and workarounds:
+Here are some common issues and workarounds:
+
+# I don't know what's wrong, help!
+
+NVM4W 1.1.11 introduces the `nvm check` command. If NVM4W detects any problems, it will display them.
+
+For example:
+
+<img width="572" alt="image" src="https://user-images.githubusercontent.com/770982/215007024-d3b60e82-c7fa-4e4d-ab75-e794eaec495e.png">
 
 # Permissions (Exit 1, Exit 5, Access Denied, Exit 145)
 
