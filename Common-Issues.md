@@ -4,11 +4,11 @@ Here are some common issues and workarounds:
 
 # I don't know what's wrong, help!
 
-NVM4W 1.1.11 introduces the `nvm check` command. If NVM4W detects any problems, it will display them.
+NVM4W 1.1.11 introduces the `nvm debug` command. If NVM4W detects any problems, it will display them.
 
 For example:
 
-<img width="572" alt="image" src="https://user-images.githubusercontent.com/770982/215007024-d3b60e82-c7fa-4e4d-ab75-e794eaec495e.png">
+<img width="572" alt="image" src="https://user-images.githubusercontent.com/770982/231642406-aafee810-7e5b-40ae-813a-74e536b1fde6.png">
 
 # Permissions (Exit 1, Exit 5, Access Denied, Exit 145)
 
