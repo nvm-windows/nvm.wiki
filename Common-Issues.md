@@ -8,7 +8,7 @@ NVM4W 1.1.11 introduces the `nvm debug` command. If NVM4W detects any problems, 
 
 For example:
 
-<img width="572" alt="image" src="https://user-images.githubusercontent.com/770982/231642406-aafee810-7e5b-40ae-813a-74e536b1fde6.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/770982/231642406-aafee810-7e5b-40ae-813a-74e536b1fde6.png">
 
 # Permissions (Exit 1, Exit 5, Access Denied, Exit 145)
 
