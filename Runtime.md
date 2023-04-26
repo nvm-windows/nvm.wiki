@@ -5,10 +5,10 @@ NVM for Windows has been a good way to work with Node.js on Windows, but I've al
 
 I eventually decided to start working on a new cross-platform version manager in 2019. I made some solid progress, but I believe the community wants more than a version manager. Many tools have come out to manage Node.js workflow, a concept which is often lumped in with "version management". I decided to rethink the whole thing, starting over from scratch, focusing on "environment management". This begins with managing JavaScript runtimes.
 
-There are far more nuances for maintaining safe and secure development environments in organizations than there are for individual developers. The Runtime core will provide an updated version management experience for everyone, but there is a direct intention to address enterprise/organizational environment management and other needs via commercial edition/add-on/services. I've setup a new company and have nearly completed initial fundraising.
+There are far more nuances for maintaining safe and secure development environments in organizations than there are for individual developers. The Runtime core will provide an updated version management experience for everyone, but there is a direct intention to address enterprise/organizational environment management and other needs via commercial edition/add-on/services. I've setup a new company and have nearly completed initial fundraising (a process of finishing paid client work - VC comes later).
 
 ## NVM4W Feature Freeze
-I intend to deprecate NVM for Windows after Runtime is released. There are two things slowing work on Runtime. First, client engagements. I am wrapping up the most time-consuming project this quarter and will have much more time in Q2 2023. The other thing slowing down Runtime development is _this_ project. So, I'm **freezing feature development** on NVM for Windows.
+I intend to deprecate NVM for Windows after Runtime is released. There are two things slowing work on Runtime. First, client engagements. I am wrapping up the most time-consuming projects, which extended into Q2 2023. My co-developer and I anticipate working on this full time come mid-May 2023. The other thing slowing down Runtime development is _this_ project. So, I'm **freezing feature development** on NVM for Windows.
 
 All new features and/or enhancements will be marked as [`consider for rt`](https://github.com/coreybutler/nvm-windows/issues?q=is%3Aissue+is%3Aopen+label%3A%22consider+for+rt%22), which means I'll be reviewing them and including those that make the cut in Runtime.
 
