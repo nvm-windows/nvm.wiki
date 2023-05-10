@@ -202,4 +202,4 @@ After a new installation, if npm is not recognized, it is usually attributed to 
 1. The user account used to install Node did not have permissions to install it properly (see [permissions](#permissions-exit-1-exit-5-access-denied-exit-145)).
 1. The user did not remove an old Node.js installation before installing NVM for Windows.
 1. A proxy or bad network connection prevented the download of npm.
-1. The user tried to install a version of Node with an ([unsupported shell](#special-terminal-shells)), such as Cygwin.
+1. The user tried to install a version of Node with an [unsupported shell](#special-terminal-shells), such as Cygwin.
