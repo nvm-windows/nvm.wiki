@@ -139,7 +139,11 @@ The primary reason why `.nvmrc` files aren't supported is due to a key differenc
 
 A shim is an executable/command that relays commands to another executable. Shims can reconstruct the command, which includes reading a config file (i.e. `.nvmrc` for a version, then constructing the command using the path to the nvmrc-specified version of Node. 
 
-Historically, shims cause edge cases on Windows systems. It is often deemed unreliable. The most common issue is failure to relay user and directory context directly to the other executable. For example, the current working directory of the shim is recognized instead of the Node executable, or the owner of the shim would differ from the user executing the script. It requires some scripts to be aware they're operating in the context of a shim instead of directly with Node.js. See the [edge cases](https://github.com/nodejs/version-management/blob/main/edge_cases.md#permission-problems-shims) in the version management workgroup. The bottom line is calling a shim is not the same as calling `node.exe`.
+Historically, shims cause edge cases on Windows systems. It is often deemed unreliable. The most common issue is failure to relay user and directory context directly to the other executable. For example, the current working directory of the shim is recognized instead of the Node executable, or the owner of the shim would differ from the user executing the script. It requires some scripts to be aware they're operating in the context of a shim instead of directly with Node.js. See the [edge cases](https://github.com/nodejs/version-management/blob/main/edge_cases.md#permission-problems-shims) in the version management workgroup. 
+
+Shims are also a potential vulnerability point that some enterprises have struggled with. Shims are fundamentally a binary injection, i.e. a shim script can be easily altered to do things like send information to 3rd parties. Scripts cannot be code signed, which is one of the ways Windows confirms whether a file is changed or not. Checksums can be used to do this manually, but it's an extra step developers rarely take (and cybersecurity teams have difficulty enforcing).
+
+The bottom line is calling a shim is not the same as calling `node.exe`.
 
 NVM for Window's was designed to use Node.js executables directly. This is why symlinks are used instead of a shim. Philosophically, it aligns with how Node (or any runtime) is used without a version manager.
 
