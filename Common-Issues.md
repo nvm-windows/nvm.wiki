@@ -56,7 +56,7 @@ _If you are working with an older version..._
 
 Some environments aren't picking up on space-escaping. If you're having problems with Windows recognizing NVM4W, try installing it on a path with no spaces, like `C:\nvm`. The same situation is relevant for the symlink path, so you may want to use something other than `C:\Program Files\nodejs` for the symlink root.
 
-# Uninstall Existing Node Installation Before Installing NVM4W
+# Uninstall Existing Node Installation Before Using NVM4W
 
 If you're unsure whether you're impacted by this, try using the [pathfinder troubleshooting utility](https://github.com/coreybutler/nvm-windows/tree/master/utilities/pathfinder).
 
