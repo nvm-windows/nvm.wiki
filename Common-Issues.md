@@ -12,7 +12,7 @@ For example:
 
 # Can't Download Latest Node.js
 
-Beware of the "eager beaver" problem. When a new release is created on Github, two things happen. First, the build process is triggered. Second, notifications are broadcast. Essentially, a race condition is created because eager beavers want to download the new binaries the second they're announced... but the binaries aren't finished building for another 15-30 minutes after a release announcement. 
+Beware of the "eager beaver" problem. When a new Node.js release is created on Github, two things happen. First, the build process is triggered. Second, notifications are broadcast. Essentially, a race condition is created because eager beavers want to download the new binaries the second they're announced... but the binaries aren't finished building for another 15-30 minutes after a release announcement. 
 
 Luckily, the resolution for this is simple... wait a few minutes and try again.
 
