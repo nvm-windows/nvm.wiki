@@ -16,7 +16,7 @@ Beware of the "eager beaver" problem. When a new release is created on Github, t
 
 Luckily, the resolution for this is simple... wait a few minutes and try again.
 
-If the latest version has been released for awhile, check your proxies and firewalls to make sure nothing is being blocked.
+If the latest version has been released for awhile, check your proxies, firewalls, and antivirus tools to make sure nothing is being blocked.
 
 Please note that we're building solutions for all of this in [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime).
 
