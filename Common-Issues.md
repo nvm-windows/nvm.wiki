@@ -10,6 +10,16 @@ For example:
 
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/770982/231642406-aafee810-7e5b-40ae-813a-74e536b1fde6.png">
 
+# Can't Download Latest Node.js
+
+Beware of the "eager beaver" problem. When a new release is created on Github, two things happen. First, the build process is triggered. Second, notifications are broadcast. Essentially, a race condition is created because eager beavers want to download the new binaries the second they're announced... but the binaries aren't finished building for another 15-30 minutes after a release announcement. 
+
+Luckily, the resolution for this is simple... wait a few minutes and try again.
+
+If the latest version has been released for awhile, check your proxies and firewalls to make sure nothing is being blocked.
+
+Please note that we're building solutions for all of this in [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime).
+
 # Permissions (Exit 1, Exit 5, Access Denied, Exit 145)
 
 By popular demand, NVM4W 1.1.8 introduced support for developer mode. In other words, you won't receive a UAC prompt to elevate permissions if it's not explicitly necessary. If you prefer to be prompted for UAC rights, use NVM4W 1.1.7. 
