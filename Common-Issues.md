@@ -12,13 +12,19 @@ For example:
 
 # Can't Download Latest Node.js
 
-Beware of the "eager beaver" problem. When a new Node.js release is created on Github, two things happen. First, the build process is triggered. Second, notifications are broadcast. Essentially, a race condition is created because eager beavers want to download the new binaries the second they're announced... but the binaries aren't finished building for another 15-30 minutes after a release announcement. 
+**The Eager Beaver Problem:**
+
+When a new Node.js release is created on Github, two things happen. First, the build process is triggered. Second, notifications are broadcast. Essentially, a race condition is created because eager beavers want to download the new binaries the second they're announced... but the binaries aren't finished building for another 15-30 minutes after a release announcement. 
 
 Luckily, the resolution for this is simple... wait a few minutes and try again.
 
 If the latest version has been released for awhile, check your proxies, firewalls, and antivirus tools to make sure nothing is being blocked.
 
 Please note that we're building solutions for all of this in [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime).
+
+**Hanging Downloads**
+
+Some users have [reported](https://github.com/coreybutler/nvm-windows/issues/1055) very slow downloads when IPv6 is enabled. This is an operating system feature that NVM4W cannot control. The common rule of thumb is to disable IPv6 if it is causing your downloads to seemingly hang or download very slowly.
 
 # Permissions (Exit 1, Exit 5, Access Denied, Exit 145)
 
