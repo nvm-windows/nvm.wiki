@@ -14,7 +14,7 @@ There are far more nuances for maintaining safe and secure development environme
 ## NVM4W Feature Freeze
 I intend to deprecate NVM for Windows after Runtime is released. ~There are two things slowing work on Runtime. First, client engagements. I am wrapping up the most time-consuming projects, which extended into Q2 2023.~ **My co-developer and I started working on this full-time on June 20, 2023.** The other thing slowing down Runtime development is _this_ project. So, I'm **freezing feature development** on NVM for Windows.
 
-> **Update:** An AWOL employee left Corey with several months of incomplete work on a client project. He is working as fast as possible to catch up and focus exclusively on Runtime.
+> ~**Update:** An AWOL employee left Corey with several months of incomplete work on a client project. He is working as fast as possible to catch up and focus exclusively on Runtime.~ This was finally resolved in February. Corey is working FT on Runtime.
 
 All new features and/or enhancements will be marked as [`consider for rt`](https://github.com/coreybutler/nvm-windows/issues?q=is%3Aissue+is%3Aopen+label%3A%22consider+for+rt%22), which means I'll be reviewing them and including those that make the cut in Runtime.
 
