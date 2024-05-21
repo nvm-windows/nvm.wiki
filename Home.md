@@ -53,3 +53,13 @@ If you need to install manually, there is a separate download called `nvm-noinst
 # Uninstall
 
 Have a look at the installation path - `C:\Users\[username]\AppData\Roaming\nvm` is the default path. In this folder you'll find unins000.exe. Double-click it and agree to removing NVM and all Node-versions in the following steps.
+
+If you do not see this file, you can uninstall manually with the following steps (done in no particular order):
+
+1. Remove the root installation directory (`NVM_HOME`). This will remove all versions of Node, npm, and the core NVM for Windows files.
+1. Remove the symlink (`NVM_SYMLINK`). This only exists if you've installed at least one version of Node with NVM for Windows.
+1. Clear/delete the environment variables (`NVM_HOME` and `NVM_SYMLINK`).
+
+For 99.999% of people, that's it.
+
+For the .001%, if you specified any registry values, they should be removed. Most people don't define registry values when installing manually, so it's unlikely this would be required. You'd confidently know if you needed to do this. The code for the official uninstaller (that ships with the automated installer) can be found [here](https://github.com/coreybutler/nvm-windows/blob/master/nvm.iss#L206-L254).
