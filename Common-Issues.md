@@ -149,11 +149,11 @@ npm i -g yarn
 
 # Why isn't .nvmrc supported? Why aren't some nvm for macOS/Linux features supported?
 
+**One of the primary reasons we don't support `.nvmrc` is to minimize security vulnerabilities.** See [this discussion](https://github.com/coreybutler/nvm-windows/discussions/1157) for an illustrative example of the vulnerabilities introduced by `.nvmrc`.
+
 > **tldr;** this feature will not be part of NVM4W (but will be part of Runtime). Some users have created workarounds:
 >
 >- [package.json script](https://github.com/coreybutler/nvm-windows/issues/1047)
-
-**One of the primary reasons we don't support `.nvmrc` is to minimize security vulnerabilities.** See [this discussion](https://github.com/coreybutler/nvm-windows/discussions/1157) for an illustrative example of the vulnerabilities introduced by `.nvmrc`.
 
 The `.nvmrc` file is a concept that's a part of the nvm project. This project is and always has been different from the original nvm project. This project does not strive to be a mirror of the original nvm project.
 
