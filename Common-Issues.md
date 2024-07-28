@@ -229,3 +229,9 @@ After a new installation, if npm is not recognized, it is usually attributed to 
 1. The user did not remove an old Node.js installation before installing NVM for Windows.
 1. A proxy or bad network connection prevented the download of npm.
 1. The user tried to install a version of Node with an [unsupported shell](#special-terminal-shells), such as Cygwin.
+
+# Why won' NVM4W support junctions?!
+
+Yes, I know how much easier some people's lives would be with junctions. However; a _very_ conservative estimate of 40% of the NVM for Windows users are enterprise users. In this scenario, it is common for users to have their programs on mapped directories/SAN/NAS drives. Junctions don't work on these. NVM for Windows has about 11M users as of this writing. There's absolutely no way I'm going to introduce a feature that can break it for over 4M people.
+
+I have considered making junctions an option, allowing people to toggle this on/off, but I don't have time to introduce that. There will be tons of users needing help moving to junctions. Besides, NVM for Windows will be replaced by [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime) in the very near future. Runtime will use a smart shim instead of symlinks, so this won't be a problem anymore.
