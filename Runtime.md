@@ -22,4 +22,4 @@ You can see the initial announcement about Runtime [here](https://github.com/cor
 
 ## Updates
 
-To be notified when the Runtime beta is ready, complete [this form](https://t.co/oGqQCM9FPx) (the last survey question allows you to sign up). I'll also post Runtime updates on Twitter (assuming Elon doesn't paywall it) [@goldglovecb](https://twitter.com/goldglovecb).
+To be directly notified when the Runtime beta is ready, complete [this form](https://t.co/oGqQCM9FPx) (the last survey question allows you to sign up). I'll also post Runtime updates on our [LinkedIn page](https://linkedin.com/company/authorsoftware) and on X/Twitter via [@authorsoftware](https://x.com/authorsoftware)/[@goldglovecb](https://twitter.com/goldglovecb).
