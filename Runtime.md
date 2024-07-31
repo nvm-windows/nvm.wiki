@@ -1,6 +1,6 @@
 > **We are now working on Runtime full-time.**
 
-Runtime is the next-generation JavaScript runtime manager we are building. It is basically NVM4W 2.0.0 with a new name, plus _much_ more. There is a heavy emphasis on supporting enterprises.
+Runtime is the next-generation JavaScript environment manager we are building. It picks up where NVM4W leaves off, with a new name and _much much_ more. There is a heavy emphasis on supporting enterprises.
 
 ## Background
 Since its inception, the Node community has evolved significantly. The way we work with JavaScript continues to change, especially as new JavaScript runtimes emerge (Deno, Bun, etc).
