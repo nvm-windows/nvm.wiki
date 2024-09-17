@@ -147,6 +147,8 @@ start-sleep -seconds 1
 npm i -g yarn
 ```
 
+Sometimes brand new installations aren't immediately available in the command prompt that launches after installing NVM for Windows. Unfortunately, a race condition can exist when the InnoSetup installer prepares to exit. In simple terms, Windows doesn't provide a way for InnoSetup to know when the `PATH` has been updated. The NVM4W script adds a simple delay in an attempt to give the operating system enough time to update the `PATH` before opening the prompt window. Unfortunately, this isn't exact and the timeframe isn't entirely predictable. Sometimes Windows lags behind the `PATH` update just long enough that it isn't complete when the terminal is opened, therefore the terminal loads an outdated `PATH`, making it seem like NVM4W isn't installed. Reopening the terminal will resolve this. This behavior is a result of using InnoSetup. [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime) (successor to NVM4W) will have an entirely different installer to resolve this problem once and for all.
+
 # Why isn't .nvmrc supported? Why aren't some nvm for macOS/Linux features supported?
 
 **One of the primary reasons we don't support `.nvmrc` is to minimize security vulnerabilities.** See [this discussion](https://github.com/coreybutler/nvm-windows/discussions/1157) for an illustrative example of the vulnerabilities introduced by `.nvmrc`.
@@ -230,7 +232,7 @@ After a new installation, if npm is not recognized, it is usually attributed to 
 1. A proxy or bad network connection prevented the download of npm.
 1. The user tried to install a version of Node with an [unsupported shell](#special-terminal-shells), such as Cygwin.
 
-# Why won' NVM4W support junctions?!
+# Why won't NVM4W support junctions?!
 
 Yes, I know how much easier some people's lives would be with junctions. However; a _very_ conservative estimate of 40% of the NVM for Windows users are enterprise users. In this scenario, it is common for users to have their programs on mapped directories/SAN/NAS drives. Junctions don't work on these. NVM for Windows has about 11M users as of this writing. There's absolutely no way I'm going to introduce a feature that can break it for over 4M people.
 
