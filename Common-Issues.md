@@ -10,6 +10,10 @@ For example:
 
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/770982/231642406-aafee810-7e5b-40ae-813a-74e536b1fde6.png">
 
+# Can't Download Old Node.js Versions
+
+In the Node Collaborators Summit held in November 2024, nodejs.org switched its download server from an NGINX server to Cloudflare Workers. There was an undetected URL formatting bug in NVM for Windows (prior to version 1.2.0) causing an extra slash in the download URLs of older versions. The old NGINX system still resolved the path formatting issue, but the new Cloudflare worker did not. This caused download failures (see #1179). The nodejs.org team provided a temporary resolution so NVM for Widows users using old versions are not affected while they upgrade to 1.2.0 or higher. I've worked with the nodejs.org folks to keep this temporary fix in place until May 2025.
+
 # Can't Download Latest Node.js
 
 **The Eager Beaver Problem:**
@@ -237,3 +241,12 @@ After a new installation, if npm is not recognized, it is usually attributed to 
 Yes, I know how much easier some people's lives would be with junctions. However; a _very_ conservative estimate of 40% of the NVM for Windows users are enterprise users. In this scenario, it is common for users to have their programs on mapped directories/SAN/NAS drives. Junctions don't work on these. NVM for Windows has about 11M users as of this writing. There's absolutely no way I'm going to introduce a feature that can break it for over 4M people.
 
 I have considered making junctions an option, allowing people to toggle this on/off, but I don't have time to introduce that. There will be tons of users needing help moving to junctions. Besides, NVM for Windows will be replaced by [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime) in the very near future. Runtime will use a smart shim instead of symlinks, so this won't be a problem anymore.
+
+# `nvm use` fails
+
+The most common reason for these failure is a missing or invalid symlink. If you run `nvm debug`, it will tell you if this is the problem.
+
+_Reasons for invalid symlinks:_
+1. The user account doesn't have permission to create symlinks.
+1. The path specified for the symlink already exists. For example, if you try to specify `C:\Program Files\nodejs` and that folder already exists, it will fail. A symlink cannot overwrite a real directory/file.
+1. Missing `NVM_SYMLINK` environment variable. 
