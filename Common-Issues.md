@@ -250,3 +250,5 @@ _Reasons for invalid symlinks:_
 1. The user account doesn't have permission to create symlinks.
 1. The path specified for the symlink already exists. For example, if you try to specify `C:\Program Files\nodejs` and that folder already exists, it will fail. A symlink cannot overwrite a real directory/file.
 1. Missing `NVM_SYMLINK` environment variable. 
+
+To resolve this problem, set your `NVM_SYMLINK` environment variable to a path that does not conflict with an existing one. For example, `C:\PATH\TO\nodejs` will work as long as `C:\PATH\TO` exists and `nodejs` does not. 
