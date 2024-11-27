@@ -244,7 +244,7 @@ I have considered making junctions an option, allowing people to toggle this on/
 
 # `nvm use` fails
 
-The most common reason for these failure is a missing or invalid symlink. If you run `nvm debug`, it will tell you if this is the problem.
+The most common reason for this failure is a missing/invalid symlink. If you run `nvm debug`, it will tell you if this is the problem.
 
 _Reasons for invalid symlinks:_
 1. The user account doesn't have permission to create symlinks.
