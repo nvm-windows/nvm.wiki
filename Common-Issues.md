@@ -4,7 +4,7 @@ Here are some common issues and workarounds:
 
 # I don't know what's wrong, help!
 
-NVM4W 1.1.11 introduces the `nvm debug` command. If NVM4W detects any problems, it will display them.
+NVM4W 1.1.11 introduced the `nvm debug` command. If NVM4W detects any problems, it will display them.
 
 For example:
 
