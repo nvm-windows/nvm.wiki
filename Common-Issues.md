@@ -10,6 +10,16 @@ For example:
 
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/770982/231642406-aafee810-7e5b-40ae-813a-74e536b1fde6.png">
 
+# Node.js Installation Fails Silently
+
+NVM for Windows used Go's [os.Rename](https://pkg.go.dev/os#Rename) to move files from temporary directories to the final installation directory. Thanks to explorations with [@thadguidry](https://github.com/thadguidry) in [#1198](https://github.com/coreybutler/nvm-windows/issues/1198) and [#1206](https://github.com/coreybutler/nvm-windows/issues/1206), we realized this function fails silently when attempting to move files across different hard drive volumes (like `C:\` and `E:\`). NVM for Windows uses Go's wonderful support for temporary directories to process installations, which use the primary volume (usually `C:\`). If you are using a different volume for your NVM for Windows installation, it would be subject to this nuance of the `os.Rename` method.
+
+At the time of this writing, a preliminary fix has been created. It is scheduled for release in v1.2.2 after we finalize testing. In the interim, users will need to install NVM for Windows on their C drive.
+
+# Can't Upgrade in v1.2.0/Upgrade Hangs
+
+Version 1.2.0 had a bug preventing the upgrade process from proceeding. It was fixed in 1.2.1. If you are using v1.2.0, you have two options. First, you can uninstall 1.2.0 and install 1.2.1 in its place. Alternatively, you can download [nvm-noinstall.zip](https://github.com/coreybutler/nvm-windows/releases/tag/1.2.1) and extract the `nvm.exe` and `author-nvm.exe` files from it. Put these in your NVM for Windows installation directory (overwrite the existing ones). 
+
 # Can't Download Old Node.js Versions
 
 In the Node Collaborators Summit held in November 2024, nodejs.org switched its download server from an NGINX server to Cloudflare Workers. There was an undetected URL formatting bug in NVM for Windows (prior to version 1.2.0) causing an extra slash in the download URLs of older versions. The old NGINX system still resolved the path formatting issue, but the new Cloudflare worker did not. This caused download failures (see #1179). The nodejs.org team provided a temporary resolution so NVM for Widows users using old versions are not affected while they upgrade to 1.2.0 or higher. I've worked with the nodejs.org folks to keep this temporary fix in place until May 2025.
