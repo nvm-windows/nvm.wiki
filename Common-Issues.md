@@ -1,4 +1,4 @@
-# 🌟 **IMPORTANT UPDATE** 👀 🌟  **(v2 Release)**
+# 🌟 **IMPORTANT UPDATE (v2)** 👀 🌟
 
 > [!CAUTION]
 > This wiki is for version 1.x.x. Version 2 has a [dedicated documentation website](https://docs.nvm-windows.com).
