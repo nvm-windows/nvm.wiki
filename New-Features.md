@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is for the legacy v1 edition. Please make new feature requests in the [Ideas & Feature Requests](https://github.com/nvm-windows/nvm/discussions/categories/ideas-feature-requests) discussion.
+
 You've landed here because you've requested a new feature in NVM for Windows. NVM for Windows is in a new feature freeze while [Runtime](https://github.com/coreybutler/nvm-windows/wiki/Runtime) is developed. This doesn't necessarily mean the feature is being dismissed though.
 
 ### If the issue is marked as `consider for rt`
