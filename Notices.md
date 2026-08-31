@@ -1,3 +1,24 @@
+> [!IMPORTANT]
+
+## Multilingual?
+
+If you are multilingual and interested in contributing to this project, we are always [looking for documentation translators](https://github.com/nvm-windows/docs/issues/28).
+
+There are no current plans to make the tool itself multilingual, but that may change in the future.
+
+## Beta Testers
+
+We're always interested in beta testers, but we do not have a formal public beta testing program. We appreciate feedback on all new release candidates, especially from users using non-American-English locales.
+
+## Maintainers
+
+If you are interested in becoming a maintainer, the best way is to provide PRs and participate in discussions/issue triage.
+
+---
+
+> [!CAUTION]
+> The following remains here for legacy/archive purposes only, as it was written for the v1 era.
+
 _Are you multilingual?_
 
 ~~I am particularly interested in finding people who can speak something other than English. Several problems have come up with non-latin character sets (Chinese, Japanese, Arabic, etc). I am also interested in producing language packs/translations for the installers. If you are interested in translating, please [signup here](https://coreybutler.typeform.com/to/ybqT6F).~~
