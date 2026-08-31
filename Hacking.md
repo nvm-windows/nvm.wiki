@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This is the guide for the legacy v1 edition. See [docs.nvm-windows.com](https://docs.nvm-windows.com) for newer versions.
+
 If you're thinking about hacking on NVM for Windows, please consider posting an issue or getting in touch with me. I'll accept most contributions, but it's worth letting me know before going to the effort.
 
 Please note that this is my first Go app. I'm open to suggestions. Please contact me privately if you have a suggestion to improve the project.
