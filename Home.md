@@ -8,11 +8,11 @@
 
 So you've decided to try out NVM for Windows, or at least learn more about it. Awesome. You can [hack on it](https://github.com/coreybutler/nvm/wiki/Hacking) or [build from source](https://github.com/coreybutler/nvm/wiki/Build-Yourself) if you want to.
 
-# Installation
+**Installation**
 
 The easiest way to get started is to use the installer. This is found in the [releases](https://github.com/coreybutler/nvm/releases). The file is called `nvm-setup.zip`, which contains `nvm-setup.exe`.
 
-### Manual Installation
+_Manual Installation_
 
 If you need to install manually, there is a separate download called `nvm-noinstall.zip`. You should also uninstall any existing versions of node.js.
 
@@ -55,7 +55,7 @@ If you need to install manually, there is a separate download called `nvm-noinst
 
   Type `nvm` in the console window. It should show the help menu. This is confirmation that NVM for Windows is successfully installed. Congrats, you did it by hand!
 
-# Uninstall
+**Uninstall**
 
 Have a look at the installation path - `C:\Users\[username]\AppData\Roaming\nvm` is the default path. In this folder you'll find unins000.exe. Double-click it and agree to removing NVM and all Node-versions in the following steps.
 
