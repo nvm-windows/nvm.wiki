@@ -14,5 +14,5 @@ It has been rejected. There should be a reason why stated in the issue.
 
 ---
 
-### Why was my feature request denied? It's a feature in nvm-sh?
+**Why was my feature request denied? It's a feature in nvm-sh?**
 See [Why aren't some nvm-sh features supported?](https://github.com/coreybutler/nvm-windows/wiki/Common-Issues#why-isnt-nvmrc-supported-why-arent-some-nvm-for-macoslinux-features-supported)
