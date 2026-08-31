@@ -10,6 +10,7 @@ This means the feature is being considered for inclusion in [Runtime](https://gi
 It probably hasn't been reviewed yet.
 
 **If the issue is closed without a label**
+
 It has been rejected. There should be a reason why stated in the issue.
 
 ---
