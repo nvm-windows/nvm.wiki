@@ -1,11 +1,11 @@
 NVM for Windows only supports what Microsoft supports. At the time of this writing, that is Windows 11 and Windows 2019+. As a matter of policy, we will not answer community requests for support below this version. If your organization absolutely needs this, contact support@author.io to arrange a custom enterprise agreement.
 
-> [!NOTE]
+> [!TIP]
 > While Windows 10 is not officially supported, we still test version 2 on it for each release. Functionally, it "works on our machines". There are some visual differences which are inconsequential to functionality. For example, Node.js installations log each progress line as they complete instead of displaying the tidy spinner/progress meter shown on Windows 11. The differences are primarily in how powershell/cmd operate. The core functionality works though. This is a use-at-your-own-risk situation though.
 
 ---
 
-> [!NOTE]
+> [!WARNING]
 > The following is outdated, retained for historical purposes.
 
 NVM for Windows doesn't support anything Microsoft doesn't support in their mainstream support line. Windows 7 reached EOL (End of Life) on [January 1, 2015](https://support.microsoft.com/en-us/lifecycle/search/default.aspx?alpha=windows%207). Windows 8 reached EOL on [January 12, 2016](https://support.microsoft.com/en-us/lifecycle/search?alpha=windows%208) with no extended support. Windows 8.1 reached EOL on January 9, 2018.
