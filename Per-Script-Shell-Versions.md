@@ -8,7 +8,7 @@
 The ability to run a specific version for a specific script/command, such as `nvm run x.x.x script.js` is frequently requested. There is no plan to support this natively. However; I am planning to add features that will 
 allow developers to mimic this functionality on their own.
 
-## Why Not?!
+**Why Not?!**
 
 First, think about what the computer is being asked to do. "Hey computer, install Node.js for just this one execution, then reinstall whatever version I had before. Oh, I may want you to also uninstall/reinstall another version in another shell, then switch back. Handle all of the npm functionality while you're at it, and the many GB of modules I have installed." When you think about it from that context, it's fairly clear that what developers really want in this circumstance is _environment_ management, not version management.
 
@@ -26,7 +26,7 @@ That said, there is a clear and present community desire for environment managem
 
 I've been working on iterations of this software, testing (privately) for quite some time now. I still feel strongly that one of the best features to build in the next version is a [hook system](https://github.com/coreybutler/nvm-windows/issues/190). By supporting hooks (similar to how git does it), developers are free to run scripts in response to system activities/actions. It is the developer's responsibility to make it work in their unique environment. This provides greater flexibility for developers and less strain on the team (of one guy) supporting this project.
 
-## Commercial Endeavors (Beyond NVM4W)
+**Commercial Endeavors (Beyond NVM4W)**
 
 As mentioned above, environment management is more complex than version management. There are tools (like Docker) that do environment management well. However; the sheer existence of these tools does not mean the workflow (i.e. how you use it) is as streamlined or as intuitive as software authors would like. The point: I've heard the community's desires/requests and I see validity in the use cases people have presented. I share the same struggles many of you do, and I feel the same pains. I've spent several years researching the workflow marketplace, speaking with developers, companies, investors, and presenting new workflow ideas. I'm also sitting on a slew of software in the "proof of concept" state... all in an effort to help make developing software a more enjoyable and concise experience.
 
