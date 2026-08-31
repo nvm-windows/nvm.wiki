@@ -1,3 +1,6 @@
+> [!CAUTION]
+> These instructions are are for legacy v1 editions. See [NVM for Windows v2 Build from Source](https://docs.nvm-windows.com/install/source) docs for updated instructions.
+
 If you want to build nvm for Windows yourself, user @Adam13531 has provided some instructions:
 
 1. Download this GitHub repo, e.g. as a zip from here.
