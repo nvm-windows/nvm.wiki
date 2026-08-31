@@ -3,7 +3,7 @@
 >
 > **Version 2 supports `.nvmrc`, `.node-version`, and `package.json` in shim mode.**
 >
-> The introduction of secure shims in v2 made this possible.
+> The introduction of secure shims in v2 made this possible. Please note the new support is not per-shell, but per-directory/project.
 
 The ability to run a specific version for a specific script/command, such as `nvm run x.x.x script.js` is frequently requested. There is no plan to support this natively. However; I am planning to add features that will 
 allow developers to mimic this functionality on their own.
