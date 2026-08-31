@@ -1,3 +1,10 @@
+> [!CAUTION]
+> This wiki is for version 1.x.x. Version 2 has a [dedicated documentation website](https://docs.nvm-windows.com).
+>
+> We will address v2 concerns in the NVM for Windows [support discussions](https://github.com/nvm-windows/nvm/discussions/categories/support).
+
+---
+
 There are a couple of common issues folks run into. I try to fix them/accept PR's when possible, but some things need to be fixed by users. 
 
 Here are some common issues and workarounds:
